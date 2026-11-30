@@ -27718,5 +27718,32 @@
     "date": "2026-11-26",
     "time": "2231",
     "text": "Officers responded to reports of a vehicle that drove into a building. Responding officers detained the adult male driver who intentionally struck the building. The lobby was unoccupied and the driver made no threats or statements indicating he wanted to harm anyone. The driver was taken into custody and transported to an area hospital for precautionary reasons. "
+  },
+  {
+    "cmd": "South Command",
+    "id": "26-312945",
+    "code": "Collision - DUI Arrest",
+    "location": "5300 Block Franklin Blvd",
+    "date": "2026-11-27",
+    "time": "1015",
+    "text": "Officers on viewed a solo vehicle collision into the front gate of the police station. Officers responded and detained the driver of the vehicle. The driver was arrested on suspicion of DUI. Thankfully, no injuries were reported."
+  },
+  {
+    "cmd": "Central Command",
+    "id": "26-313471",
+    "code": "Subject Stop - Firearm Arrest",
+    "location": "21st St & K St",
+    "date": "2026-11-27",
+    "time": "2253",
+    "text": "Officers conducting proactive enforcement observed a group of subjects wearing face masks and attempted to contact them. As officers attempted to contact the group, all three of the suspects fled on foot, one with what appeared to be an object in his waistband. As the suspect attempted to access the item, officers deployed a taser. The suspect was detained and officers located an illegally possessed loaded firearm with an extended magazine on the suspect. Officers located and detained a second suspect after another brief foot pursuit. The suspect with the firearm was transported to an area hospital prior to being booked and the second suspect was issued a citation and released. The third suspect was not located."
+  },
+  {
+    "cmd": "North Command",
+    "id": "26-313514",
+    "code": "Traffic Stop-Firearm Arrest",
+    "location": "Northview Dr & W El Camino Ave",
+    "date": "2026-11-27",
+    "time": "2349",
+    "text": "Officers conducted a traffic stop of a vehicle. Officers located an illegally possessed, loaded firearm on the driver. The driver was arrested on related charges."
   }
 ]
