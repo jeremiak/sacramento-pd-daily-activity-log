@@ -27754,5 +27754,23 @@
     "date": "2026-11-28",
     "time": "1625",
     "text": "Officers responded to reports of a suspect who pointed a gun at a victim. As responding officers arrived on scene, they located the suspect leaving the area. Through their investigation, officers determined the suspect pointed a firearm at two victims. Upon a search of the residence, officers located the firearm used by the suspect. The suspect was arrested on related charges."
+  },
+  {
+    "cmd": "North Command",
+    "id": "26-314381",
+    "code": "Pursuit - Arrest",
+    "location": "Haggin Ave. & Northglen St.",
+    "date": "2026-11-29",
+    "time": "0103",
+    "text": "Officers attempted to conduct a traffic stop of an electric motorcycle. The rider of the motorcycle did not stop, and a slow speed pursuit ensued. The suspect eventually disembarked from the motorcycle and fled on foot. Officers detained the suspect nearby. The suspect was arrested on charges related to the pursuit."
+  },
+  {
+    "cmd": "Central Command",
+    "id": "26-314694",
+    "code": "DUI - ARREST",
+    "location": "N ST AND 21ST ST",
+    "date": "2026-11-29",
+    "time": "1545",
+    "text": "Officers responded to reports of a collision involving a moving vehicle and a parked vehicle. Upon contacting the driver, officers observed signs of intoxication. The driver was booked on related charges."
   }
 ]
