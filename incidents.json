@@ -27790,5 +27790,23 @@
     "date": "2026-12-02",
     "time": "0022",
     "text": "Officers conducted a traffic stop of a vehicle. The vehicle failed to yield and fled from officers, leading officers on a pursuit. The pursuit ended when the suspect vehicle became involved in a collision. The driver and passenger of the suspect vehicle, were safely detained, and no injuries were reported from the collision. While contacting the suspect vehicle's driver, officers observed signs of intoxication. The driver was booked on related charges. "
+  },
+  {
+    "cmd": "Central Command",
+    "id": "26-318669",
+    "code": "Suspicious Vehicle - Firearm Arrest",
+    "location": "10th St & L St",
+    "date": "2026-12-03",
+    "time": "2206",
+    "text": "Officers observed a firearm in plain view, inside of an unoccupied vehicle. Through their investigation, officers determined the suspect associated with the vehicle and firearm. Upon the suspect's return to the vehicle, officers arrested the suspect. "
+  },
+  {
+    "cmd": "Central Command",
+    "id": "26-318673",
+    "code": "Pursuit - Firearm Arrest",
+    "location": "21st St & Broadway",
+    "date": "2026-12-03",
+    "time": "2212",
+    "text": "Officers attempted to conduct a traffic stop of a vehicle. The vehicle did not yield and a pursuit ensued. During the pursuit, a passenger of the vehicle fled from it on foot but was quickly detained. The remaining three occupants of the vehicle abandoned the vehicle a short time later and fled on foot but were detained with the assistance of the Air Unit. Officers located a firearm in the vehicle. The driver of the vehicle and the initial passenger that fled from it were arrested."
   }
 ]
