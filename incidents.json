@@ -27808,5 +27808,41 @@
     "date": "2026-12-03",
     "time": "2212",
     "text": "Officers attempted to conduct a traffic stop of a vehicle. The vehicle did not yield and a pursuit ensued. During the pursuit, a passenger of the vehicle fled from it on foot but was quickly detained. The remaining three occupants of the vehicle abandoned the vehicle a short time later and fled on foot but were detained with the assistance of the Air Unit. Officers located a firearm in the vehicle. The driver of the vehicle and the initial passenger that fled from it were arrested."
+  },
+  {
+    "cmd": "Central Command",
+    "id": "26-319612",
+    "code": "Suspicious Vehicle-Firearm Arrest",
+    "location": "20th St & O St",
+    "date": "2026-12-04",
+    "time": "2113",
+    "text": "Officers contacted two people in a vehicle and in plain view observed a firearm, narcotics and container of alcohol. Both suspects in the vehicle were arrested on related charges."
+  },
+  {
+    "cmd": "Central Command",
+    "id": "26-319740",
+    "code": "Traffic Stop-Firearm Arrest",
+    "location": "2nd St & J St",
+    "date": "2026-12-04",
+    "time": "2353",
+    "text": "Officers conducted a traffic stop of a vehicle and observed an open container of alcohol inside. During a further search of the vehicle, officers located an illegally possessed loaded firearm. The driver was arrested on related charges."
+  },
+  {
+    "cmd": "Central Command",
+    "id": "26-320301",
+    "code": "Suspicious Circumstances-Arrest",
+    "location": "100 Block J St",
+    "date": "2026-12-05",
+    "time": "1652",
+    "text": "Officers responded to reports of a female yelling for help. Responding officers conducted an investigation and attempted to detain a suspect on scene. During the encounter, the suspect resisted officers but was detained. The suspect was found to have an outstanding felony warrant for his arrest."
+  },
+  {
+    "cmd": "South Command",
+    "id": "26-320424",
+    "code": "1400 Block Kitchner Rd",
+    "location": "Disturbance-Arrest",
+    "date": "2026-12-05",
+    "time": "1920",
+    "text": "Officers responded to reports of a disturbance involving a known subject. Responding officers coordinated their response and resources, and safely detained the suspect. Officers located two loaded air soft guns, and the detained suspect had an outstanding felony warrant. The suspect was arrested on related charges."
   }
 ]
