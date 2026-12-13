@@ -27871,5 +27871,50 @@
     "date": "2026-12-09",
     "time": "1634",
     "text": "Officers responded to reports of a vehicle accident. The suspect vehicle collided with 3 unoccupied parked vehicles and the front of a nearby building, causing minor damage. Officers arrived on scene and contacted the suspect, who was observed to be under the influence. No injuries were reported from the scene and the driver was booked on DUI related charges. "
+  },
+  {
+    "cmd": "East Command",
+    "id": "26-324820",
+    "code": "Incomplete Call to Police-Arrest",
+    "location": "2900 Block Ramona Ave",
+    "date": "2026-12-10",
+    "time": "1538",
+    "text": "Officers responded to an incomplete call to police related to a possible domestic violence incident. An Uncrewed Aerial Systems (UAS) trained officer deployed their equipment and located the vehicle involved in the incident. The UAS officer was able to guide other officers on the ground to the vehicle and officers safely detained the suspect. As a result of officers' investigation, the suspect was arrested on charges related to assault with a deadly weapon and false imprisonment.  "
+  },
+  {
+    "cmd": "South Command",
+    "id": "26-324869",
+    "code": "Pursuit-Arrest",
+    "location": "24th St & 37th Ave",
+    "date": "2026-12-10",
+    "time": "1626",
+    "text": "Officers attempted to conduct a traffic stop for an e-bike violation. The suspect on the e-bike did not stop and a pursuit ensued. The suspect was able to elude pursuing officers, however a witnessing caller provided officers with the location of the suspect. Officers responded to the area and safely detained the suspect. He was arrested and booked a Juvenile Hall on related charges."
+  },
+  {
+    "cmd": "South Command",
+    "id": "26-324891",
+    "code": "Hit-And-Run Collison - Arrest",
+    "location": "24th St & Encinal Ave",
+    "date": "2026-12-10",
+    "time": "1654",
+    "text": "Officers responded to reports of a hit and run involving a pedestrian. Responding officers located the involved pedestrian who sustained non life threatening injuries. Through officers’ investigation, officers located the suspect at a nearby residence. The suspect was arrested on related charges. "
+  },
+  {
+    "cmd": "South Command",
+    "id": "26-325180",
+    "code": "Robbery-Arrest",
+    "location": "10 Block Massie Ct",
+    "date": "2026-12-10",
+    "time": "2241",
+    "text": "Officers responded to reports of a robbery at gunpoint. Officers located the suspect at a nearby establishment and safely detained him. Officers recovered a replica firearm on the suspect. The suspect was arrested on robbery related charges."
+  },
+  {
+    "cmd": "North Command",
+    "id": "26-325195",
+    "code": "Stabbing-Investigation",
+    "location": "2400 Block Northgate Blvd",
+    "date": "2026-12-10",
+    "time": "2309",
+    "text": "Officers responded to reports of a stabbing. Responding officers located an adult male victim with at least one stab wound. The victim was transported to an area hospital with non-life threatening injuries. Officers conducted an investigation and a report was generated."
   }
 ]
