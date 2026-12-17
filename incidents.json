@@ -27943,5 +27943,23 @@
     "date": "2026-12-13",
     "time": "1711",
     "text": "Officers responded to reports of a robbery. Officers later located the suspect and the stolen property. The suspect was arrested and booked on related charges."
+  },
+  {
+    "cmd": "North Command",
+    "id": "26-328558",
+    "code": "Pursuit-DUI Arrest",
+    "location": "Rio Linda Blvd & Rivera Dr",
+    "date": "2026-12-14",
+    "time": "1542",
+    "text": "Officers attempted to conduct a traffic stop. The vehicle failed to yield and a pursuit ensued. The suspect was later safely detained and found to under driving under the influence. The suspect was arrested on related charges."
+  },
+  {
+    "cmd": "South Command",
+    "id": "26-328737",
+    "code": "Pursuit-DUI Arrest",
+    "location": "Consumnes River Blvd & Delta Shores Cir",
+    "date": "2026-12-14",
+    "time": "1935",
+    "text": "Officers attempted to conduct a traffic stop. The vehicle failed to yield and a pursuit ensued. The suspect driver was later involved in a collision and fled on foot. The suspect was safely detained and found to under driving under the influence. The suspect was arrested on related charges and outstanding warrants."
   }
 ]
