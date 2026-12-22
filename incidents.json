@@ -27988,5 +27988,32 @@
     "date": "2026-12-18",
     "time": "2224",
     "text": "Officers responded to a report of a suspect who attempted to burn a victim. The suspect left prior to officers’ arrival. Later that day the suspect was reportedly back on scene. Responding officers detained the suspect and arrested him on related charges."
+  },
+  {
+    "cmd": "North Command",
+    "id": "26-332919",
+    "code": "Stolen Vehicle - Arrest",
+    "location": "900 Block Eleanor Ave",
+    "date": "2026-12-19",
+    "time": "1129",
+    "text": "Officers located a stolen vehicle in the area. The driver of the vehicle was safely detained and arrested on related charges."
+  },
+  {
+    "cmd": "Central Command",
+    "id": "26-333133",
+    "code": "Subject Stop - Arrest",
+    "location": "9th St & K St",
+    "date": "2026-12-19",
+    "time": "1623",
+    "text": "Officers contacted a subject who was walking in the roadway. During the encounter, the suspect was physically resistive causing minor injuries to the officers. The suspect was safely detained and arrested on related charges."
+  },
+  {
+    "cmd": "South Command",
+    "id": "26-333319",
+    "code": "Subject Stop - Firearm Arrest",
+    "location": "La Mancha Way & Mack Rd",
+    "date": "2026-12-19",
+    "time": "2023",
+    "text": "Officers contacted several subjects in the area. One of the suspects was found to be in possession of a loaded firearm and narcotics. The suspect also had an outstanding warrant. The suspect was arrested on related charges."
   }
 ]
