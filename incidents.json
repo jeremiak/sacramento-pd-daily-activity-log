@@ -28078,5 +28078,23 @@
     "date": "2026-12-24",
     "time": "1420",
     "text": "Officers responded to reports of a robbery. Nearby bike officers located the robbery suspect and he was safely detained."
+  },
+  {
+    "cmd": "North Command",
+    "id": "26-339275",
+    "code": "Assault - Arrest",
+    "location": "2500 Block of River Plaza Drive",
+    "date": "2026-12-27",
+    "time": "0027",
+    "text": "Officers responded to reports of a suspect assaulting a victim with a machete. Officers arrived on scene and located the suspect detained by the victim. No injuries were report and the suspect was booked on related charges. "
+  },
+  {
+    "cmd": "East Command",
+    "id": "26-339735",
+    "code": "Burglary - Arrest",
+    "location": "3000 Notre Dame Drive",
+    "date": "2026-12-27",
+    "time": "1508",
+    "text": "Officers responded to reports of a burglary alarm. Officers arrived on scene and safely detained the suspect. The suspect was booked on related charges and their outstanding warrants. "
   }
 ]
