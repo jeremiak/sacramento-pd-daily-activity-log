@@ -28096,5 +28096,23 @@
     "date": "2026-12-27",
     "time": "1508",
     "text": "Officers responded to reports of a burglary alarm. Officers arrived on scene and safely detained the suspect. The suspect was booked on related charges and their outstanding warrants. "
+  },
+  {
+    "cmd": "East Command",
+    "id": "26-340174",
+    "code": "Assault - Investigation",
+    "location": "8000 Block of La Riviera Drive",
+    "date": "2026-12-28",
+    "time": "0518",
+    "text": "Officers responded to reports of an assault. The victim was transported to an area hospital with non-life-threatening injuries. The suspect left the scene prior to officer's arrival and the investigation is still active.  "
+  },
+  {
+    "cmd": "East Command",
+    "id": "26-340596",
+    "code": "Pursuit - Arrest",
+    "location": "8600 Block of Fruitridge Road",
+    "date": "2026-12-28",
+    "time": "1551",
+    "text": "Officers responded to reports of a sideshow. Once on scene, officers observed participating vehicles leaving the area. Officers conducted a traffic stop of one of the vehicles, which failed to yield. Officers pursued the fleeing vehicle, which ultimately stopped. The driver was safely detained and booked on related charges. "
   }
 ]
