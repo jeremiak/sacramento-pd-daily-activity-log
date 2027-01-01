@@ -28114,5 +28114,23 @@
     "date": "2026-12-28",
     "time": "1551",
     "text": "Officers responded to reports of a sideshow. Once on scene, officers observed participating vehicles leaving the area. Officers conducted a traffic stop of one of the vehicles, which failed to yield. Officers pursued the fleeing vehicle, which ultimately stopped. The driver was safely detained and booked on related charges. "
+  },
+  {
+    "cmd": "South Command",
+    "id": "26-340850",
+    "code": "Assault - Arrest",
+    "location": "700 Block of Warner Street",
+    "date": "2026-12-29",
+    "time": "0000",
+    "text": "Officers responded to reports of stabbing. Officers arrived on scene and located the victim, with non-life-threatening injuries. The suspect left the scene prior to officer's arrival. Officers conducted follow up and safely located the suspect. The suspect was booked on related charges. "
+  },
+  {
+    "cmd": "South Command",
+    "id": "26-341702",
+    "code": "Burglary - Arrest",
+    "location": "2600 Block of Land Park Drive",
+    "date": "2026-12-29",
+    "time": "2300",
+    "text": "Officers responded to reports of a burglary. The victim locked the suspect in a room, until Police arrived. The suspect was safely detained and booked on related charges. "
   }
 ]
